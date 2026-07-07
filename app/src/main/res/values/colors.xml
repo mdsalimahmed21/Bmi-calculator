@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#FF6A00</color>
+    <color name="primary_dark">#E65F00</color>
+    <color name="primary_light">#FFF0E6</color>
+    <color name="secondary">#FFA726</color>
+    <color name="accent">#4CAF50</color>
+
+    <color name="background">#FFF7F2</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="error">#F44336</color>
+
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- BMI Category Colors -->
+    <color name="underweight">#2196F3</color>
+    <color name="normal">#4CAF50</color>
+    <color name="overweight">#FF9800</color>
+    <color name="obese">#F44336</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#FF6A00</color>
+    <color name="gradient_end">#FFA726</color>
+</resources>

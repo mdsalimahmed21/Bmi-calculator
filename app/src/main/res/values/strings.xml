@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Smart BMI Calculator</string>
+    <string name="subtitle">Know Your Health Instantly</string>
+    <string name="tagline">Fast • Accurate • Healthy</string>
+    <string name="powered_by">Powered by Android Expert</string>
+
+    <string name="height">Height</string>
+    <string name="weight">Weight</string>
+    <string name="age">Age</string>
+    <string name="gender">Gender</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+
+    <string name="unit_cm">cm</string>
+    <string name="unit_kg">kg</string>
+    <string name="unit_years">years</string>
+
+    <string name="calculate">Calculate BMI</string>
+    <string name="your_bmi">Your BMI</string>
+    <string name="category">Category</string>
+    <string name="healthy_weight_range">Healthy Weight Range</string>
+
+    <string name="underweight">Underweight</string>
+    <string name="normal">Normal</string>
+    <string name="overweight">Overweight</string>
+    <string name="obese">Obese</string>
+
+    <string name="error_invalid_height">Height must be between 80 and 250 cm</string>
+    <string name="error_invalid_weight">Weight must be between 20 and 300 kg</string>
+    <string name="error_invalid_age">Age must be between 2 and 120 years</string>
+    <string name="error_empty_fields">Please fill all fields</string>
+
+    <string name="health_tips">Health Tips</string>
+    <string name="history">History</string>
+    <string name="settings">Settings</string>
+</resources>
